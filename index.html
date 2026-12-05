@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>É que eu preciso dizer que te amo.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Gochi+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="som" src="musica.mp3" preload="none" loop></audio>
+
+<!-- 1. ENVELOPE -->
+<header class="capa" id="capa">
+  <!-- 5. MÚSICA -->
+<section class="musica-sec" id="musica">
+  <h2 class="titulo reveal">Leia a carta escutando nossa música amor.</h2>
+  <div class="player reveal" id="player">
+    <div class="vinil"><span></span></div>
+    <div class="info">
+      <p class="faixa-nome">Preciso Dizer Que Te Amo</p>
+      <p class="artista">Cazuza</p>
+      <input type="range" id="prog" min="0" max="100" value="0" aria-label="Progresso">
+      <button class="btn" id="tocar">▶ tocar</button>
+    </div>
+  </div>
+</section>
+</main>
+  <span class="deco d1">☁️</span><span class="deco d2">⭐</span><span class="deco d3">💗</span><span class="deco d4">✨</span>
+  <p class="bilhete">Fiz uma carta pra você mor</p>
+  <button class="envelope" id="envelope" aria-label="Abrir a carta">
+    <span class="env-fundo"></span>
+    <span class="env-carta">Para a minha aninha🧡</span>
+    <span class="env-frente"></span>
+    <span class="env-aba"></span>
+    <span class="selo">♥</span>
+  </button>
+  <p class="dica">toque no envelope para abrir</p>
+  <a href="#carta" id="ler" hidden></a>
+</header>
+
+<main>
+  
+<!-- 2. CARTA -->
+<section class="carta-sec" id="carta">
+  <article class="papel reveal">
+    <span class="fita"></span>
+    <img class="sticker s1" src="kitty3.png" alt="">
+    <img class="sticker s2" src="snupy1.png" alt="">
+    <h1>Minha aninha,</h1>
+    <p>De início, quero agradecer por todas as chances que você já me deu, eu não venho sendo um homem bom pra você há um tempo porém mesmo com os problemas, mesmo podendo escolher ir, você SEMPRE escolhe ficar.</p>
+    <p>Sou grato pelos nossos momentos bons, momentos ruins, pelos momentos que rimos juntos e pelos momentos que choramos juntos, eu quero sempre estar ao seu lado não importa a situação.</p>
+    <p>Eu não sei se eu vou entregar esse site a você um dia, no momento que estou produzindo esse site estamos brigados e você já me disse que não gosta de receber presentes desse jeito porque você sente que eu só faço isso pra gente ficar bem.</p>
+    <p>Mas de todo o meu coração, eu estou fazendo isso por vontade própria porque eu gosto de fazer esses presentes pra você, eu espero que você goste amor.</p>
+    <p class="ass">Com todo o meu amor,<br><strong>seu anjinho Murilo.</strong> ♥</p>
+    <figure class="mini"><img src="amor8.jpeg" alt="Foto do casal"><figcaption>(nós dois bem lindos)</figcaption></figure>
+  </article>
+</section>
+
+<!-- 3. LIVRO POP-UP -->
+<section class="popup-sec" id="livro">
+  <h2 class="titulo reveal">Amar é ser, e para mim ser é você.</h2>
+
+  <div class="livro" id="livro-el">
+    <!-- Página 1 -->
+    <div class="spread ativo">
+      <div class="cena">
+        <div class="chao"></div>
+        <span class="peca nuvem" style="--d:.1s;left:8%">☁️</span>
+        <span class="peca nuvem" style="--d:.3s;right:10%;top:12%">☁️</span>
+        <img class="peca gato" style="--d:.5s" src="kitty1.png" alt="">
+        <span class="peca coracao" style="--d:.8s">💗</span>
+      </div>
+      <h3>Começo</h3>
+      <p>De melhores amigos agora somos o amor da vida um do outro.</p>
+    </div>
+    <!-- Página 2 -->
+    <div class="spread">
+      <div class="cena">
+        <div class="chao"></div>
+        <span class="peca estrela" style="--d:.1s;left:12%">⭐</span>
+        <span class="peca estrela" style="--d:.3s;right:14%;top:8%">🌟</span>
+        <img class="peca casa" style="--d:.5s" src="snupy2.png" alt="">
+        <figure class="peca foto" style="--d:.8s"><img src="amor9.jpeg" alt=""></figure>
+      </div>
+      <h3>Juntos</h3>
+      <p>Fortes estamos, amando estamos e consertando estamos.</p>
+    </div>
+    <!-- Página 3 -->
+    <div class="spread">
+      <div class="cena">
+        <div class="chao"></div>
+        <span class="peca nuvem" style="--d:.1s;left:6%">🌈</span>
+        <img class="peca gato g2" style="--d:.4s" src="kitty2.png" alt="">
+        <img class="peca casa c2" style="--d:.6s" src="snupy2.png" alt="">
+        <span class="peca faixa" style="--d:.9s">te amo ♥</span>
+      </div>
+      <h3>Para sempre</h3>
+      <p>Estar, cuidar e ficar para sempre um com outro.</p>
+    </div>
+
+    <div class="nav">
+      <button id="ant" aria-label="Página anterior">◀</button>
+      <span class="pontos"><i class="on"></i><i></i><i></i></span>
+      <button id="prox" aria-label="Próxima página">▶</button>
+    </div>
+  </div>
+</section>
+
+<!-- 4. ÁLBUM -->
+<section class="album-sec" id="album">
+  <h2 class="titulo reveal">Minhas fotos favoritas da minha vida.</h2>
+  <p class="sub reveal">toque numa foto para virar e ler o recado</p>
+  <div class="album">
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="amor1.jpeg" alt="Foto 1" loading="lazy"><b>vc sendo linda como sempre parte 1</b></span><span class="verso">Tipo vc é MUITO linda como pode genti fico gag<br><small>04/09</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="amor9.jpeg" alt="Foto 2" loading="lazy"><b>Nóis dois bem tumblr ibiza</b></span><span class="verso">Esses dias da viagem foram meus dias favoritos estar o dia todo com vc foi tão bom espero poder fazer de novo um dia amor te amo.<br><small>21/07</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="dante1.jpeg" alt="Gatinho" loading="lazy"><b>Nosso filhe fujao</b></span><span class="verso">O mastigadinho que não é mais mastigado af nosso filho ta muito lindo<br><small>19/11</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="amor6.jpeg" alt="Foto 4" loading="lazy"><b>Nossa primeirissima viagem</b></span><span class="verso">Nossa essa viagem foi tão boa amei e tipo a gente ficou bem junto together amu<br><small>02/04</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="amor2.jpeg" alt="Foto 5" loading="lazy"><b>vc sendo linda como sempre parte 2</b></span><span class="verso">Ainda estou gag com a sua beleza<br><small>04/09</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="dante2.jpeg" alt="Gatinho" loading="lazy"><b>Dante nosso amado</b></span><span class="verso">Farmando aura meu resenhudo fujao<br><small>19/11</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="amor7.jpeg" alt="Foto 7" loading="lazy"><b>A gente bem do mal😈</b></span><span class="verso">Uma das nossa primeiras fotos bem fofo né<br><small>29/03</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="amor3.jpeg" alt="Foto 8" loading="lazy"><b>vc sendo linda como sempre parte 3</b></span><span class="verso">sim sou apaixonado por vc me mande mais fotos por favor eu amo quando vc me manda foto de vc.<br><small>04/09</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="casal.jpeg" alt="Foto 9" loading="lazy"><b>O casal mais lindo do brasil</b></span><span class="verso">Praiou amor amu nos praia surfistão<br><small>20/11</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="dante4.jpeg" alt="Gatinho" loading="lazy"><b>Dante dorminhoco amamos</b></span><span class="verso">bixo fofo da vontade de morder<br><small>07/11</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="amor4.jpeg" alt="Foto 11" loading="lazy"><b>vc sendo linda como sempre parte 4</b></span><span class="verso">EU SOU AFICIONADO NESSA FOTO TE AMO AI QUE DELICIA DE MULHER<br><small>13/04?</small></span></label>
+    <label class="polaroid"><input type="checkbox"><span class="face"><img src="amor5.jpeg" alt="Foto 12" loading="lazy"><b>Primeiro datezão</b></span><span class="verso">Nosso primeiro date ai amo genti muito fofo essa foi A NOSSA PRIMEIRA FOTO DE CASAL AMU<br><small>15/03</small></span></label>
+   
+  </div>
+</section>
+
+
+
+<!-- 6. PRESENTE -->
+<section class="presente-sec" id="presente">
+  <h2 class="titulo reveal">🎁 Um presentinho pra você</h2>
+  <p class="sub reveal">toque no presente para abrir</p>
+  <button class="presente" id="presente-btn" aria-expanded="false" aria-label="Abrir o presente">
+    <span class="p-cartao"><small>seu gift card Roblox</small><b id="codigo">RBVA 5TVD X6AJ3T38</b></span>
+    <span class="p-caixa"><i class="p-fita"></i></span>
+    <span class="p-tampa"><i class="p-fita"></i><i class="laco">🎀</i></span>
+  </button>
+  <div class="p-acoes" id="p-acoes" hidden><button class="btn" id="copiar">📋 copiar código</button></div>
+  <div class="confete" id="confete" aria-hidden="true"></div>
+</section>
+
+<footer class="fim">
+  <img class="sticker" src="kitty2.png" alt="">
+  <p>Amor eu love you and i quero ficar contigo até nois ficar veio</p>
+  <small>feito com amor e bastante guaravita.</small>
+</footer>
+
+<script>
+const $ = s => document.querySelector(s);
+/* Envelope */
+const env = $('#envelope');
+env.addEventListener('click', () => {
+  env.classList.add('aberto'); $('#ler').hidden = false;
+  setTimeout(() => $('#carta').scrollIntoView({behavior:'smooth'}), 1400);
+});
+/* Revelar ao rolar */
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('vis')), {threshold:.2});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+/* Livro pop-up */
+const pgs = [...document.querySelectorAll('.spread')], pts = [...document.querySelectorAll('.pontos i')];
+let i = 0;
+const ir = n => { i = (n + pgs.length) % pgs.length;
+  pgs.forEach((p,k) => p.classList.toggle('ativo', k === i));
+  pts.forEach((p,k) => p.classList.toggle('on', k === i)); };
+$('#prox').onclick = () => ir(i + 1); $('#ant').onclick = () => ir(i - 1);
+/* Música */
+const som = $('#som'), btn = $('#tocar'), prog = $('#prog'), pl = $('#player');
+btn.onclick = () => som.paused ? som.play().catch(() => $('#aviso').hidden = false) : som.pause();
+som.onplay = () => { pl.classList.add('tocando'); btn.textContent = '⏸ pausar'; };
+som.onpause = () => { pl.classList.remove('tocando'); btn.textContent = '▶ tocar'; };
+som.onerror = () => $('#aviso').hidden = false;
+som.ontimeupdate = () => prog.value = som.duration ? som.currentTime / som.duration * 100 : 0;
+prog.oninput = () => som.duration && (som.currentTime = prog.value / 100 * som.duration);
+/* Presente */
+const pbtn = $('#presente-btn');
+pbtn.addEventListener('click', () => {
+  const abre = !pbtn.classList.contains('aberto');
+  pbtn.classList.toggle('aberto', abre); pbtn.setAttribute('aria-expanded', abre);
+  $('#p-acoes').hidden = !abre;
+  if (abre) for (let n = 0; n < 16; n++) {
+    const s = document.createElement('span');
+    s.textContent = ['💗','⭐','✨','🎀','💛'][n % 5];
+    s.style.cssText = `--x:${(Math.random() - .5) * 280}px;--y:${-120 - Math.random() * 160}px;--r:${Math.random() * 360}deg;animation-delay:${Math.random() * .25}s`;
+    $('#confete').appendChild(s); setTimeout(() => s.remove(), 1800);
+  }
+});
+$('#copiar').onclick = async () => {
+  const t = $('#codigo').textContent, b = $('#copiar');
+  try { await navigator.clipboard.writeText(t); }
+  catch (e) { const r = document.createRange(); r.selectNodeContents($('#codigo')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand('copy'); }
+  b.textContent = '✔ copiado!'; setTimeout(() => b.textContent = '📋 copiar código', 2000);
+};
+</script>
+</body>
+</html>
